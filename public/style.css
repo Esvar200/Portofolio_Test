@@ -423,3 +423,25 @@ footer { background: #080d1b; color: #9fb0cc; border-top: 1px solid #26335a; pad
   .js h2.rv::before { width: 44px; }
   section { padding: 1.5rem 0; }
 }
+
+/* Featured certificate: Claude Certified Architect, Foundations */
+.certs .cert-featured {
+  position: relative;
+  margin-bottom: .4rem;
+  padding: .85rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    linear-gradient(135deg, var(--accent), var(--cyan)) border-box;
+  box-shadow: var(--shadow);
+}
+.certs .cert-featured a {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-underline-offset: 4px;
+}
+.certs .cert-featured .ic { width: .95em; height: .95em; }
